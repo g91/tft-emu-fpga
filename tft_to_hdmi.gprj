@@ -1,0 +1,19 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW2AR-18C" pn="GW2AR-LV18QN88C8/I7">gw2ar18c-000</Device>
+    <FileList>
+        <File path="src/top.v" type="file.verilog" enable="1"/>
+        <File path="src/spi_receiver.v" type="file.verilog" enable="1"/>
+        <File path="src/framebuffer.v" type="file.verilog" enable="1"/>
+        <File path="src/vga_timing.v" type="file.verilog" enable="1"/>
+        <File path="src/fb_scaler.v" type="file.verilog" enable="1"/>
+        <File path="src/tmds_encoder.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi_out.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi_pll.v" type="file.verilog" enable="1"/>
+        <File path="src/tft_to_hdmi.cst" type="file.cst" enable="1"/>
+        <File path="src/tft_to_hdmi.sdc" type="file.sdc" enable="1"/>
+    </FileList>
+</Project>

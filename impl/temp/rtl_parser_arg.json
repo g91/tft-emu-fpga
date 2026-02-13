@@ -1,0 +1,45 @@
+{
+ "Device" : "GW2AR-18C",
+ "Files" : [
+  {
+   "Path" : "D:/code/tft-emu-fpga/src/top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "D:/code/tft-emu-fpga/src/spi_receiver.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "D:/code/tft-emu-fpga/src/framebuffer.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "D:/code/tft-emu-fpga/src/vga_timing.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "D:/code/tft-emu-fpga/src/fb_scaler.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "D:/code/tft-emu-fpga/src/tmds_encoder.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "D:/code/tft-emu-fpga/src/hdmi_out.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "D:/code/tft-emu-fpga/src/hdmi_pll.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "D:/code/tft-emu-fpga/impl/temp/rtl_parser.result",
+ "Top" : "",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}

@@ -1,0 +1,104 @@
+[
+ {
+  "InstFile" : "D:/code/tft-emu-fpga/src/top.v",
+  "InstLine" : 14,
+  "InstName" : "top",
+  "ModuleFile" : "D:/code/tft-emu-fpga/src/top.v",
+  "ModuleLine" : 14,
+  "ModuleName" : "top",
+  "SubInsts" : [
+   {
+    "InstFile" : "D:/code/tft-emu-fpga/src/top.v",
+    "InstLine" : 42,
+    "InstName" : "u_pll",
+    "ModuleFile" : "D:/code/tft-emu-fpga/src/hdmi_pll.v",
+    "ModuleLine" : 18,
+    "ModuleName" : "hdmi_pll"
+   },
+   {
+    "InstFile" : "D:/code/tft-emu-fpga/src/top.v",
+    "InstLine" : 83,
+    "InstName" : "u_spi",
+    "ModuleFile" : "D:/code/tft-emu-fpga/src/spi_receiver.v",
+    "ModuleLine" : 21,
+    "ModuleName" : "spi_receiver"
+   },
+   {
+    "InstFile" : "D:/code/tft-emu-fpga/src/top.v",
+    "InstLine" : 138,
+    "InstName" : "u_fb",
+    "ModuleFile" : "D:/code/tft-emu-fpga/src/framebuffer.v",
+    "ModuleLine" : 24,
+    "ModuleName" : "framebuffer"
+   },
+   {
+    "InstFile" : "D:/code/tft-emu-fpga/src/top.v",
+    "InstLine" : 169,
+    "InstName" : "u_vga",
+    "ModuleFile" : "D:/code/tft-emu-fpga/src/vga_timing.v",
+    "ModuleLine" : 15,
+    "ModuleName" : "vga_timing"
+   },
+   {
+    "InstFile" : "D:/code/tft-emu-fpga/src/top.v",
+    "InstLine" : 186,
+    "InstName" : "u_scaler",
+    "ModuleFile" : "D:/code/tft-emu-fpga/src/fb_scaler.v",
+    "ModuleLine" : 41,
+    "ModuleName" : "fb_scaler"
+   },
+   {
+    "InstFile" : "D:/code/tft-emu-fpga/src/top.v",
+    "InstLine" : 232,
+    "InstName" : "u_osd",
+    "ModuleFile" : "D:/code/tft-emu-fpga/src/top.v",
+    "ModuleLine" : 395,
+    "ModuleName" : "osd_nosignal",
+    "SubInsts" : [
+     {
+      "InstFile" : "D:/code/tft-emu-fpga/src/top.v",
+      "InstLine" : 620,
+      "InstName" : "u_font",
+      "ModuleFile" : "D:/code/tft-emu-fpga/src/top.v",
+      "ModuleLine" : 309,
+      "ModuleName" : "font_rom"
+     }
+    ]
+   },
+   {
+    "InstFile" : "D:/code/tft-emu-fpga/src/top.v",
+    "InstLine" : 255,
+    "InstName" : "u_hdmi",
+    "ModuleFile" : "D:/code/tft-emu-fpga/src/hdmi_out.v",
+    "ModuleLine" : 13,
+    "ModuleName" : "hdmi_out",
+    "SubInsts" : [
+     {
+      "InstFile" : "D:/code/tft-emu-fpga/src/hdmi_out.v",
+      "InstLine" : 38,
+      "InstName" : "enc_b",
+      "ModuleFile" : "D:/code/tft-emu-fpga/src/tmds_encoder.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "tmds_encoder"
+     },
+     {
+      "InstFile" : "D:/code/tft-emu-fpga/src/hdmi_out.v",
+      "InstLine" : 48,
+      "InstName" : "enc_g",
+      "ModuleFile" : "D:/code/tft-emu-fpga/src/tmds_encoder.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "tmds_encoder"
+     },
+     {
+      "InstFile" : "D:/code/tft-emu-fpga/src/hdmi_out.v",
+      "InstLine" : 58,
+      "InstName" : "enc_r",
+      "ModuleFile" : "D:/code/tft-emu-fpga/src/tmds_encoder.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "tmds_encoder"
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top" Register="62" Alu="25" Lut="11" Ssram="6" T_Register="416(62)" T_Alu="224(25)" T_Lut="738(11)" T_Bsram="45(0)" T_Ssram="6(6)">
+ <SubModule name="u_pll"/>
+ <SubModule name="u_spi" Register="134" Alu="22" Lut="80" T_Register="134(134)" T_Alu="22(22)" T_Lut="80(80)"/>
+ <SubModule name="u_fb" Register="15" Alu="40" Lut="211" Bsram="44" T_Register="15(15)" T_Alu="40(40)" T_Lut="211(211)" T_Bsram="44(44)"/>
+ <SubModule name="u_vga" Register="47" Lut="45" T_Register="47(47)" T_Lut="45(45)"/>
+ <SubModule name="u_scaler" Register="41" Lut="35" T_Register="41(41)" T_Lut="35(35)"/>
+ <SubModule name="u_osd" Register="75" Alu="38" Lut="145" T_Register="75(75)" T_Alu="38(38)" T_Lut="145(145)" T_Bsram="1(0)">
+  <SubModule name="u_font" Bsram="1" T_Bsram="1(1)"/>
+ </SubModule>
+ <SubModule name="u_hdmi" T_Register="42(0)" T_Alu="99(0)" T_Lut="211(0)">
+  <SubModule name="enc_b" Register="14" Alu="33" Lut="89" T_Register="14(14)" T_Alu="33(33)" T_Lut="89(89)"/>
+  <SubModule name="enc_g" Register="14" Alu="33" Lut="55" T_Register="14(14)" T_Alu="33(33)" T_Lut="55(55)"/>
+  <SubModule name="enc_r" Register="14" Alu="33" Lut="67" T_Register="14(14)" T_Alu="33(33)" T_Lut="67(67)"/>
+ </SubModule>
+</Module>
